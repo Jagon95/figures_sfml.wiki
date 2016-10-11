@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/Jagon95/figures_sfml/master/Class%20Diagram2.png)
